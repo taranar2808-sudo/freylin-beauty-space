@@ -1,0 +1,11 @@
+node_modules/
+.env
+
+# SQLite database + WAL/SHM sidecar files
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+credentials/
+# Uploaded user content (portfolio photos) — not part of the codebase
+uploads/

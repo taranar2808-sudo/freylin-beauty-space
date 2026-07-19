@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Freylin Beauty Space — Bremervörde</title>
+<meta name="description" content="Freylin Beauty Space — private beauty studio in Bremervörde, Niedersachsen. Nails, lashes &amp; brows. One guest, one appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Marck Script is the Cyrillic fallback for the decorative script accents:
+     Pinyon Script has no Cyrillic glyphs, so RU/UA text falls through to it. -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500;600&family=Marck+Script&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="services.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="logo">
+      <span class="logo__name">FREYLIN</span>
+      <span class="logo__sub" data-i18n="brand.tagline">beauty space</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#masters" data-i18n="nav.masters">Masters</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contacts">Contact</a>
+    </nav>
+
+    <div class="header__right">
+      <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Language">
+        <button type="button" class="lang-switcher__btn" data-lang="de">DE</button>
+        <button type="button" class="lang-switcher__btn" data-lang="en">EN</button>
+        <button type="button" class="lang-switcher__btn" data-lang="ua">UA</button>
+        <button type="button" class="lang-switcher__btn" data-lang="ru">RU</button>
+      </div>
+
+      <a href="#booking" class="btn btn--primary btn--sm" data-i18n="nav.bookNow">Book now</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <p class="eyebrow">Bremervörde · Niedersachsen</p>
+      <h1 class="hero__title">Freylin</h1>
+      <p class="hero__script" data-i18n="brand.tagline">beauty space</p>
+
+      <p class="hero__promise" data-i18n="hero.promise">
+        Beauty you'll want to return to.<br>
+        Quiet, privacy and attention to detail —<br>
+        <em>one guest, one appointment.</em>
+      </p>
+
+      <div class="hero__actions">
+        <a href="#booking" class="btn btn--primary" data-i18n="hero.cta">Book an appointment</a>
+        <a href="#masters" class="btn btn--ghost" data-i18n="hero.ctaSecondary">View services</a>
+      </div>
+
+      <dl class="hero__stats">
+        <div class="hero__stat">
+          <dt>5.0</dt>
+          <dd data-i18n="hero.stat1">Client rating</dd>
+        </div>
+        <div class="hero__stat">
+          <dt>10+</dt>
+          <dd data-i18n="hero.stat2">Years of craft</dd>
+        </div>
+        <div class="hero__stat">
+          <dt>100%</dt>
+          <dd data-i18n="hero.stat3">Sterile instruments</dd>
+        </div>
+        <div class="hero__stat">
+          <dt>1:1</dt>
+          <dd data-i18n="hero.stat4">One guest at a time</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section section--alt" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__intro">
+          <p class="script-accent" aria-hidden="true" data-i18n="accent.about">atmosphere</p>
+          <h2 class="section-title" data-i18n="about.title">A quiet place for unhurried beauty</h2>
+          <p class="about__text" data-i18n="about.p1">Freylin Beauty Space is set in a historic building in the heart of Bremervörde. No queues, no rush — soft light, calm luxury and time that belongs to you alone.</p>
+          <p class="about__text" data-i18n="about.p2">Every visit here is a ritual, not a race. We book one guest at a time, so the studio is always quiet — and always yours.</p>
+        </div>
+
+        <div class="about__features">
+          <div class="feature">
+            <h3 class="feature__title" data-i18n="about.f1.title">Historic setting</h3>
+            <p class="feature__text" data-i18n="about.f1.text">A carefully restored space with character — calm, warm and unlike a typical salon.</p>
+          </div>
+          <div class="feature">
+            <h3 class="feature__title" data-i18n="about.f2.title">Full privacy</h3>
+            <p class="feature__text" data-i18n="about.f2.text">One guest — one appointment. Your time in the studio is entirely your own.</p>
+          </div>
+          <div class="feature">
+            <h3 class="feature__title" data-i18n="about.f3.title">Sterility first</h3>
+            <p class="feature__text" data-i18n="about.f3.text">Medical-grade disinfection and sealed instruments for every single visit.</p>
+          </div>
+          <div class="feature">
+            <h3 class="feature__title" data-i18n="about.f4.title">Considered care</h3>
+            <p class="feature__text" data-i18n="about.f4.text">We take the time to understand what suits you — no conveyor-belt treatments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MASTERS + SERVICES ============ -->
+  <section class="masters section" id="masters">
+    <div class="container">
+      <p class="script-accent" aria-hidden="true" data-i18n="accent.masters">our masters</p>
+      <h2 class="section-title" data-i18n="masters.title">Masters &amp; services</h2>
+
+      <p class="services-status" id="services-loading" data-i18n="common.loading" hidden>Loading…</p>
+      <div class="services-status services-status--error" id="services-error" hidden>
+        <span data-i18n="error.servicesLoad">Failed to load services.</span>
+        <button type="button" class="btn-link" id="services-retry" data-i18n="common.retry">Retry</button>
+      </div>
+
+      <article class="master">
+        <!-- Real photo later: drop an <img> into .master__photo-inner (or set its
+             background-image) and remove the caption — frame, oval and pearl stay. -->
+        <div class="master__photo" aria-hidden="true">
+          <div class="master__photo-frame">
+            <div class="master__photo-inner master__photo-inner--antonina">
+              <span class="master__photo-caption" data-i18n="master.nails.portrait">Portrait · Antonina</span>
+            </div>
+          </div>
+        </div>
+        <div class="master__body">
+          <p class="eyebrow eyebrow--green" data-i18n="master.nails.role">Nail expert</p>
+          <h3 class="master__name" data-i18n="master.nails.name">Antonina</h3>
+          <p class="master__desc" data-i18n="master.nails.desc">Manicure &amp; pedicure specialist with a precise, minimal-fuss approach to long-lasting nail care.</p>
+          <div class="master__services" id="services-antonina"></div>
+          <a href="#booking" class="btn btn--ghost btn--sm" data-i18n="masters.bookWith">Book an appointment</a>
+        </div>
+      </article>
+
+      <article class="master master--reverse">
+        <div class="master__photo" aria-hidden="true">
+          <div class="master__photo-frame">
+            <div class="master__photo-inner master__photo-inner--elena">
+              <span class="master__photo-caption" data-i18n="master.lashes.portrait">Portrait · Elena</span>
+            </div>
+          </div>
+        </div>
+        <div class="master__body">
+          <p class="eyebrow eyebrow--green" data-i18n="master.lashes.role">Lash &amp; brow stylist</p>
+          <h3 class="master__name" data-i18n="master.lashes.name">Elena</h3>
+          <p class="master__desc" data-i18n="master.lashes.desc">Lashes &amp; brows artisan, known for soft, natural volume and perfectly mapped brow shaping.</p>
+          <div class="master__services" id="services-elena"></div>
+          <a href="#booking" class="btn btn--ghost btn--sm" data-i18n="masters.bookWith">Book an appointment</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="portfolio section section--alt" id="portfolio">
+    <div class="container">
+      <p class="script-accent" aria-hidden="true" data-i18n="accent.portfolio">our work</p>
+      <h2 class="section-title" data-i18n="portfolio.title">Portfolio</h2>
+
+      <div class="portfolio-filters" id="portfolio-filters">
+        <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="portfolio.filterAll">All</button>
+        <button type="button" class="filter-btn" data-filter="nails" data-i18n="portfolio.filterNails">Antonina (Nails)</button>
+        <button type="button" class="filter-btn" data-filter="lashes" data-i18n="portfolio.filterLashes">Elena (Lashes)</button>
+      </div>
+
+      <p class="portfolio-loading" id="portfolio-loading" data-i18n="common.loading">Loading…</p>
+      <p class="portfolio-loading" id="portfolio-error" data-i18n="portfolio.error" hidden>Could not load the portfolio. Please try again later.</p>
+      <p class="portfolio-loading" id="portfolio-empty" data-i18n="portfolio.empty" hidden>New work photos are coming soon.</p>
+
+      <div class="portfolio-grid" id="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ REVIEWS ============ -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="reviews__head">
+        <div>
+          <p class="script-accent" aria-hidden="true" data-i18n="accent.reviews">kind words</p>
+          <h2 class="section-title section-title--tight" data-i18n="reviews.title">What our guests say</h2>
+        </div>
+        <div class="reviews__rating">
+          <span class="reviews__rating-num">5.0</span>
+          <span class="reviews__rating-stars" aria-hidden="true">★★★★★</span>
+          <span class="reviews__rating-label" data-i18n="reviews.ratingLabel">Average rating</span>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <figure class="review-card">
+          <blockquote class="review-card__text" data-i18n="reviews.r1.text">Finally a place where nobody rushes. Flawless manicure and complete calm — I leave feeling like I actually rested.</blockquote>
+          <figcaption class="review-card__name" data-i18n="reviews.r1.name">Anna M.</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote class="review-card__text" data-i18n="reviews.r2.text">The brow shaping is the best I've ever had. Soft, natural, precise — and the studio itself is simply beautiful.</blockquote>
+          <figcaption class="review-card__name" data-i18n="reviews.r2.name">Kateryna S.</figcaption>
+        </figure>
+        <figure class="review-card">
+          <blockquote class="review-card__text" data-i18n="reviews.r3.text">You are truly the only guest. No noise, no waiting — just an hour that belongs to you. I wouldn't go anywhere else.</blockquote>
+          <figcaption class="review-card__name" data-i18n="reviews.r3.name">Julia B.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq section section--alt" id="faq">
+    <div class="container faq__inner">
+      <p class="script-accent" aria-hidden="true" data-i18n="accent.faq">questions</p>
+      <h2 class="section-title" data-i18n="faq.title">Frequently asked</h2>
+
+      <div class="faq__list" id="faq-list">
+        <details class="faq-item">
+          <summary class="faq-item__q" data-i18n="faq.q1">How do I book an appointment?</summary>
+          <p class="faq-item__a" data-i18n="faq.a1">Use the online booking below — choose your master, service, date and time. You'll see only the slots that are actually free.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q" data-i18n="faq.q2">Can I reschedule or cancel?</summary>
+          <p class="faq-item__a" data-i18n="faq.a2">Of course. Please let us know at least 24 hours in advance so we can offer your time to another guest.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q" data-i18n="faq.q3">How can I pay?</summary>
+          <p class="faq-item__a" data-i18n="faq.a3">Cash and card are both welcome. Prices are listed next to each service and confirmed before we begin.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-item__q" data-i18n="faq.q4">What is a visit like?</summary>
+          <p class="faq-item__a" data-i18n="faq.a4">You are the only guest in the studio. We take our time — a visit at Freylin is a ritual, not a rush.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING ============ -->
+  <section class="booking section" id="booking">
+    <div class="container">
+      <div class="booking__head">
+        <p class="script-accent" aria-hidden="true" data-i18n="accent.booking">welcome</p>
+        <h2 class="section-title section-title--tight" data-i18n="booking.title">Book your appointment</h2>
+        <p class="booking__lead" data-i18n="booking.lead">Choose a master, a service and a time that suits you.</p>
+      </div>
+
+      <div class="booking-widget" id="booking-widget-box">
+
+        <ol class="booking-steps" id="booking-steps">
+          <li class="booking-steps__item is-active" data-step="1" data-i18n="steps.master">Master</li>
+          <li class="booking-steps__item" data-step="2" data-i18n="steps.service">Service</li>
+          <li class="booking-steps__item" data-step="3" data-i18n="steps.dateTime">Date &amp; time</li>
+          <li class="booking-steps__item" data-step="4" data-i18n="steps.details">Details</li>
+        </ol>
+
+        <div class="booking-panel" id="booking-panel">
+
+          <!-- STEP 1: MASTER -->
+          <div class="booking-view is-active" data-view="1">
+            <h3 class="booking-view__title" data-i18n="view1.title">Choose a direction</h3>
+            <div class="choice-grid">
+              <button type="button" class="choice-card" data-master="nails">
+                <span class="choice-card__title" data-i18n="choice.nails.title">Nails</span>
+                <span class="choice-card__sub" data-i18n="choice.nails.sub">Antonina — Manicure &amp; Pedicure</span>
+              </button>
+              <button type="button" class="choice-card" data-master="lashes">
+                <span class="choice-card__title" data-i18n="choice.lashes.title">Lashes &amp; Brows</span>
+                <span class="choice-card__sub" data-i18n="choice.lashes.sub">Elena — Lash &amp; Brow Stylist</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- STEP 2a: CATEGORY -->
+          <div class="booking-view" data-view="2">
+            <h3 class="booking-view__title" data-i18n="view2.title">Choose a category</h3>
+
+            <p class="services-status" id="service-list-loading" data-i18n="common.loading" hidden>Loading…</p>
+            <div class="services-status services-status--error" id="service-list-error" hidden>
+              <span data-i18n="error.servicesLoad">Failed to load services.</span>
+              <button type="button" class="btn-link" id="service-list-retry" data-i18n="common.retry">Retry</button>
+            </div>
+
+            <div class="category-grid" id="category-grid"></div>
+            <button type="button" class="btn-link" data-back="1" data-i18n="common.back">&larr; Back</button>
+          </div>
+
+          <!-- STEP 2b: SERVICE WITHIN CATEGORY -->
+          <div class="booking-view" data-view="2b">
+            <h3 class="booking-view__title" data-i18n="view2b.title">Choose a service</h3>
+
+            <div class="service-list" id="service-list"></div>
+            <button type="button" class="btn-link" data-back="2" data-i18n="common.back">&larr; Back</button>
+          </div>
+
+          <!-- STEP 2c: OPTIONAL ADD-ONS -->
+          <div class="booking-view" data-view="2c">
+            <h3 class="booking-view__title" data-i18n="view2c.title">Additional options</h3>
+            <p class="addons-hint" data-i18n="addons.hint">Optional — choose as many as you like, or none.</p>
+
+            <div class="addon-list" id="addon-list"></div>
+
+            <button type="button" class="btn btn--primary btn--block" id="to-step-3" data-i18n="common.continue">Continue</button>
+            <button type="button" class="btn-link" data-back="2b" data-i18n="common.back">&larr; Back</button>
+          </div>
+
+          <!-- STEP 3: DATE & TIME -->
+          <div class="booking-view" data-view="3">
+            <h3 class="booking-view__title" data-i18n="view3.title">Choose date &amp; time</h3>
+
+            <div class="date-grid" id="date-grid"></div>
+
+            <p class="services-status" id="time-grid-loading" data-i18n="common.loading" hidden>Loading…</p>
+            <div class="services-status services-status--error" id="time-grid-error" hidden>
+              <span data-i18n="error.slotsLoad">Failed to load available times.</span>
+              <button type="button" class="btn-link" id="time-grid-retry" data-i18n="common.retry">Retry</button>
+            </div>
+            <!-- Empty ≠ error: a day with no free slots (or a closed day) -->
+            <p class="services-status" id="time-grid-empty" data-i18n="slots.empty" hidden>No free time slots on this date.</p>
+
+            <div class="time-grid" id="time-grid"></div>
+
+            <button type="button" class="btn btn--primary btn--block" id="to-step-4" data-i18n="common.continue" disabled>Continue</button>
+            <!-- data-back is set dynamically: "2c" when add-ons were offered, else "2b" -->
+            <button type="button" class="btn-link" id="step3-back" data-back="2b" data-i18n="common.back">&larr; Back</button>
+          </div>
+
+          <!-- STEP 4: CONTACT FORM -->
+          <div class="booking-view" data-view="4">
+            <h3 class="booking-view__title" data-i18n="view4.title">Your details</h3>
+
+            <div class="booking-summary" id="booking-summary"></div>
+
+            <form class="booking-form" id="booking-form" novalidate>
+              <label class="field">
+                <span class="field__label" data-i18n="field.name">Name</span>
+                <input type="text" id="input-name" name="name" data-i18n-placeholder="placeholder.name" placeholder="Jane Doe" autocomplete="name" required>
+              </label>
+
+              <label class="field">
+                <span class="field__label" data-i18n="field.phone">Phone</span>
+                <input type="tel" id="input-phone" name="phone" data-i18n-placeholder="placeholder.phone" placeholder="49 151 234 567" inputmode="numeric" autocomplete="tel" required>
+              </label>
+
+              <!-- TODO: link the consent text to a real privacy-policy
+                   (Datenschutz) page once one exists — the footer's
+                   #impressum / #datenschutz anchors are dead placeholders.
+                   GDPR compliance is handled as a separate task. -->
+              <label class="consent">
+                <input type="checkbox" id="input-consent" class="consent__check">
+                <span class="consent__text" data-i18n="consent.label">I agree to the processing of my personal data for the purpose of this booking.</span>
+              </label>
+
+              <p class="form-error" id="form-error" hidden></p>
+
+              <!-- Business rejection from Workflow 3 (slot_taken): the backend
+                   message is shown verbatim, distinct from network errors -->
+              <div class="services-status services-status--error" id="slot-taken-notice" hidden>
+                <span id="slot-taken-message"></span>
+                <button type="button" class="btn-link" id="slot-taken-retry" data-i18n="booking.chooseAnotherTime">Choose another time</button>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--block" id="submit-btn" data-i18n="common.confirmBooking" disabled>Confirm booking</button>
+            </form>
+
+            <button type="button" class="btn-link" data-back="3" data-i18n="common.back">&larr; Back</button>
+          </div>
+
+          <!-- SUCCESS VIEW -->
+          <div class="booking-view" data-view="success">
+            <div class="success-block">
+              <div class="success-block__icon">&#10003;</div>
+              <h3 class="success-block__title" data-i18n="success.title">Booking confirmed</h3>
+              <p class="success-block__text" data-i18n="success.text">We look forward to seeing you. A confirmation has been sent to our team.</p>
+              <div class="booking-summary" id="success-details"></div>
+              <button type="button" class="btn btn--ghost" id="restart-btn" data-i18n="common.makeAnotherBooking">Make another booking</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<footer class="contact" id="contact">
+  <div class="container">
+    <div class="contact__grid">
+      <div class="contact__intro">
+        <p class="contact__logo">FREYLIN <span data-i18n="brand.tagline">beauty space</span></p>
+        <p class="contact__lead" data-i18n="contact.lead">A quiet studio in the heart of Bremervörde. We are waiting for you.</p>
+        <a href="#booking" class="btn btn--light" data-i18n="nav.bookNow">Book now</a>
+      </div>
+
+      <div class="contact__col">
+        <p class="contact__heading" data-i18n="contact.addressLabel">Address</p>
+        <p class="contact__text">Bremervörde,<br>Niedersachsen, Germany</p>
+        <a class="contact__link" href="https://maps.google.com/?q=Bremerv%C3%B6rde" target="_blank" rel="noopener noreferrer" data-i18n="footer.viewMap">View on map</a>
+      </div>
+
+      <div class="contact__col">
+        <p class="contact__heading" data-i18n="contact.hoursLabel">Hours</p>
+        <p class="contact__text" data-i18n="contact.hours">Tue–Sat, by appointment</p>
+        <p class="contact__heading contact__heading--gap" data-i18n="footer.follow">Follow</p>
+        <div class="contact__socials">
+          <a class="contact__social" href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact__col">
+        <p class="contact__heading" data-i18n="footer.legal">Legal</p>
+        <a class="contact__link" href="#impressum">Impressum</a>
+        <a class="contact__link" href="#datenschutz">Datenschutz</a>
+      </div>
+    </div>
+
+    <p class="contact__copy" data-i18n="footer.copy">&copy; 2026 Freylin Beauty Space. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
