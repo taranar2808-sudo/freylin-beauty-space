@@ -16,7 +16,7 @@ import { PORTFOLIO_UPLOADS_DIR } from './services/portfolioStorage.js';
 // HTML needs no auth on purpose: the data is protected at the API level
 // (requireAdminAuth inside the admin router), not by hiding pages.
 const ADMIN_STATIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '../admin');
-
+const PUBLIC_STATIC_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '../');
 // create-booking carries only short text fields — anything bigger than this
 // is garbage, so body-parser rejects it with 413 before it eats memory.
 export const JSON_BODY_LIMIT = '10kb';
@@ -69,6 +69,7 @@ export function createApp({
   // Admin panel: JSON API + session auth first, static login/dashboard
   // pages after (so /admin/api/* never falls through to the filesystem).
   app.use('/admin', createAdminRouter(admin), express.static(ADMIN_STATIC_DIR));
+  app.use(express.static(PUBLIC_STATIC_DIR));
   // Both busy-time sources are honored everywhere: local bookings AND manual
   // Google Calendar events (freebusy) block slots in /available-slots and are
   // re-checked in /create-booking, fail-open on Google outages.
